@@ -4,4 +4,5 @@ IDEM307 Generative AI and Design 期末考的雙語複習講義：知識系統�
 
 Bilingual study reader for the IDEM307 final exam: knowledge system, mind map, model answers for all 27 preparation questions, glossary, question previews, and in-browser highlights and notes.
 
-線上版 / Live: https://hycsposad113.github.io/idem307-exam-map/
+- 考試地圖 / Exam map: https://hycsposad113.github.io/idem307-exam-map/
+- 快速複習 / Quick review: https://hycsposad113.github.io/idem307-exam-map/quick-review.html
